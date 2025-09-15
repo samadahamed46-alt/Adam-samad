@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h1 class="logo">My Portfolio</h1>
+      <ul class="nav-links">
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Profile Section -->
+  <section id="profile" class="section profile">
+    <img src="1.jpg" alt="My Photo" class="profile-pic">
+    <h2>Hello, I'm <span>ahamed adam samad </span></h2>
+    <p>A passionate student learning HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="section about">
+    <h2>About Me</h2>
+    <p>
+      I am a student interested in web development.  
+      I love building projects with HTML, CSS, and JavaScript.  
+      My goal is to become a full stack developer.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects">
+    <h2>My Projects</h2>
+    <div class="project-container">
+      <div class="project-card">
+        <h3>Project 1</h3>
+        <p>A simple HTML website about my hobbies.</p>
+      </div>
+      <div class="project-card">
+        <h3>Project 2</h3>
+        <p>A CSS design project with animations.</p>
+      </div>
+      <div class="project-card">
+        <h3>Project 3</h3>
+        <p>A JavaScript app (like a calculator or todo list).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p class="form-message"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Your Name | Student Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
